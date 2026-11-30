@@ -15,10 +15,13 @@ public class PlayerMovement : MonoBehaviour
 
     void Update()
     {
-        Movement();
+        
     }
 
-
+    private void FixedUpdate()
+    {
+        Movement();
+    }
     void Movement()
     {
         //Makes the character move
