@@ -221,11 +221,86 @@ Tilemap:
   m_TileAssetArray:
   - serializedVersion: 2
     m_RefCount: 0
+    m_Data: {fileID: 11400000, guid: 0444288b34432ba429d35a41004fe4ea, type: 2}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: 11400000, guid: c4a73f66de08b1e45bc8c2c8946f5439, type: 2}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: 11400000, guid: 8c61e0f761aebe9468ad6fdb6bb6ad67, type: 2}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: 11400000, guid: e9a5a5041ec06cb46b97a6983246b14a, type: 2}
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 11400000, guid: 4fd541619dd92024a87f4f61639e6d01, type: 2}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: 11400000, guid: b25c39854ea026041b5033829138cac9, type: 2}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: 11400000, guid: 388400f635332b740a3e1589569a923e, type: 2}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: 11400000, guid: a60f31e7bb0352b4d80cd167f8423a7c, type: 2}
   m_TileSpriteArray:
   - serializedVersion: 2
     m_RefCount: 0
+    m_Data: {fileID: 796639255, guid: 0cf05452384e1d447b66adeb442a6c4b, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: 1212880433, guid: 0cf05452384e1d447b66adeb442a6c4b, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: 150945156, guid: 0cf05452384e1d447b66adeb442a6c4b, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: 2116293889, guid: 0cf05452384e1d447b66adeb442a6c4b, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: 1722379652, guid: 0cf05452384e1d447b66adeb442a6c4b, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: 590889611, guid: 0cf05452384e1d447b66adeb442a6c4b, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: -672234180, guid: 0cf05452384e1d447b66adeb442a6c4b, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: 151913699, guid: 0cf05452384e1d447b66adeb442a6c4b, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: -631760188, guid: 0cf05452384e1d447b66adeb442a6c4b, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: 1422904905, guid: 0cf05452384e1d447b66adeb442a6c4b, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: -2076455032, guid: 0cf05452384e1d447b66adeb442a6c4b, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: -508599973, guid: 0cf05452384e1d447b66adeb442a6c4b, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: -214017609, guid: 0cf05452384e1d447b66adeb442a6c4b, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: 208017115, guid: 0cf05452384e1d447b66adeb442a6c4b, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: -1432648813, guid: 0cf05452384e1d447b66adeb442a6c4b, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: -7515351085824507945, guid: 0cf05452384e1d447b66adeb442a6c4b, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: -190101321, guid: 0cf05452384e1d447b66adeb442a6c4b, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: -1431594106, guid: 0cf05452384e1d447b66adeb442a6c4b, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 0
+    m_Data: {fileID: 497472916, guid: 0cf05452384e1d447b66adeb442a6c4b, type: 3}
   m_TileMatrixArray:
   - serializedVersion: 2
     m_RefCount: 0
@@ -253,8 +328,8 @@ Tilemap:
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Origin: {x: -6, y: 0, z: 0}
-  m_Size: {x: 6, y: 5, z: 1}
+  m_Origin: {x: -10, y: -5, z: 0}
+  m_Size: {x: 17, y: 14, z: 1}
   m_TileAnchor: {x: 0.5, y: 0.5, z: 0}
   m_TileOrientation: 0
   m_TileOrientationMatrix:
@@ -687,7 +762,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 2
   m_MaskInteraction: 0
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
