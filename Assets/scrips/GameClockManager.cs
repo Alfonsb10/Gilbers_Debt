@@ -12,6 +12,9 @@ public class GameClockManager : MonoBehaviour
     [SerializeField] private TMP_Text monthText;
     private float elaspedTime;
 
+    [Space(9)]
+    [SerializeField] private bool pauseTime;
+
     [Header("Time in a day in seconds (86400 = 1 day)")]
     [SerializeField] private float timeInADay = 86400f;
 
@@ -36,14 +39,18 @@ public class GameClockManager : MonoBehaviour
 
     private void Update()
     {
-        elaspedTime += Time.deltaTime * timeScale;
-        // elaspedTime %= timeInADay;
-        if (elaspedTime >= timeInADay)
+        if (!pauseTime)
         {
-            KnockOut();
-        }
+            elaspedTime += Time.deltaTime * timeScale;
+            // elaspedTime %= timeInADay;
+            if (elaspedTime >= timeInADay)
+            {
+                KnockOut();
+            }
 
-        UpdateClockUI();
+            UpdateClockUI();
+        }
+        
         
     }
 
@@ -54,9 +61,9 @@ public class GameClockManager : MonoBehaviour
 
         int hours = Mathf.FloorToInt(elaspedTime / 3600f);
         int minutes = Mathf.FloorToInt((elaspedTime - hours * 3600f) / 60f);
-        int seconds = Mathf.FloorToInt((elaspedTime - hours * 3600f) - minutes / 60f);
+        int seconds = Mathf.FloorToInt(((elaspedTime - hours * 3600f) - minutes *60));
 
-        string clockString = string.Format("{0:00}:{1:00}", hours, minutes);
+        string clockString = string.Format("{0:00}:{1:00}", hours, minutes/*, seconds*/); //":{2:00}" -- seconds if needed
         clockText.text = clockString;
 
         string dayString = string.Format("Day: {0}", currentDay);    
@@ -84,8 +91,13 @@ public class GameClockManager : MonoBehaviour
     }
     void KnockOut()
     {
+        GameObject Temp = GameObject.Find("Player");
+        Temp.transform.Rotate(0, 90, 0);
+
+        
 
 
+        
         AdvanceDay();
     }
     void AdvanceDay()
