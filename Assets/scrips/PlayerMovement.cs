@@ -51,8 +51,10 @@ public class PlayerMovement : MonoBehaviour
     void WalkingAnimation(Vector2 inputs)
     {
         
+
         if (inputs != Vector2.zero)
         {
+           
             if (direction.x > 0)
             {
                 flip.flipX = true;
@@ -78,6 +80,7 @@ public class PlayerMovement : MonoBehaviour
                
             }
         }
+        
        
 
        
