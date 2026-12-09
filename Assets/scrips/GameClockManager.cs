@@ -14,7 +14,8 @@ public class GameClockManager : MonoBehaviour
 
     [Space(9)]
     [SerializeField] private bool pauseTime;
-
+     public bool isInBed = false;
+    
     [Header("Time in a day in seconds (86400 = 1 day)")]
     [SerializeField] private float timeInADay = 86400f;
 
@@ -30,7 +31,11 @@ public class GameClockManager : MonoBehaviour
     [Header("Current year, 1 and up")]
     [SerializeField] private float currentYear = 1;
 
+    [SerializeField] private float sleepDuration = 3f;
+    private float sleepStartTime;
+    private float sleepTimer;
 
+    static public PlayerMovement playerMovement;
 
     private void Start()
     {
@@ -41,8 +46,19 @@ public class GameClockManager : MonoBehaviour
     {
         if (!pauseTime)
         {
-            elaspedTime += Time.deltaTime * timeScale;
-            // elaspedTime %= timeInADay;
+            if (isInBed)
+            {
+                playerMovement.enabled = false;
+
+                sleepTimer += Time.deltaTime;
+                float t = Mathf.Clamp01(sleepDuration > 0f ? sleepTimer / sleepDuration : 1f);
+                elaspedTime = Mathf.Lerp(sleepStartTime, timeInADay, t);
+
+            }
+            else
+            {
+                elaspedTime += Time.deltaTime * timeScale;
+            }
             if (elaspedTime >= timeInADay)
             {
                 KnockOut();
@@ -53,7 +69,14 @@ public class GameClockManager : MonoBehaviour
         
         
     }
+    public void StartSleep()
+    {
+        if (isInBed) return;
 
+        isInBed = true; 
+        sleepStartTime = elaspedTime;
+        sleepTimer = 0f;
+    }
     void UpdateClockUI()
     {
 
@@ -91,17 +114,19 @@ public class GameClockManager : MonoBehaviour
     }
     void KnockOut()
     {
-        GameObject Temp = GameObject.Find("Player");
-        Temp.transform.Rotate(0, 90, 0);
+        if (!isInBed)
+        {
+            Debug.Log("KnockedOut");
+            // We add debuff for falling asleep on the floor insted of in the bed
+        }
 
-        
-
-
-        
         AdvanceDay();
-    }
+    }   
     void AdvanceDay()
     {
+        isInBed = false;
+        sleepTimer = 0f;
+        playerMovement.enabled = true;
         currentDay += 1;
         if (currentDay > 28 && currentMonth < 3)
         {

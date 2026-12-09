@@ -19,7 +19,10 @@ public class PlayerMovement : MonoBehaviour
     private float currentSpeedX;
     private float currentSpeedY;
    
-
+    void Start()
+    {
+        GameClockManager.playerMovement = this;
+    }
 
     void Update()
     {

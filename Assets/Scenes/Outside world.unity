@@ -3447,12 +3447,14 @@ MonoBehaviour:
   dayText: {fileID: 1288389036}
   monthText: {fileID: 335779858}
   pauseTime: 0
+  isInBed: 0
   timeInADay: 86400
   timeScale: 60
-  StartHour: 23
+  StartHour: 6
   currentDay: 1
   currentMonth: 0
   currentYear: 1
+  sleepDuration: 3
 --- !u!114 &1605135654
 MonoBehaviour:
   m_ObjectHideFlags: 0

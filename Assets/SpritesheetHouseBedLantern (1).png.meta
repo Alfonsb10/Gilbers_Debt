@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: 90559163caa4d274cbb054f2c35cb224
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7518684962054007801
+    second: SpritesheetHouseBedLantern (1)_0
+  - first:
+      213: 4007201899961917002
+    second: SpritesheetHouseBedLantern (1)_1
+  - first:
+      213: 6113496537819635129
+    second: SpritesheetHouseBedLantern (1)_2
+  - first:
+      213: -4883936809977869077
+    second: SpritesheetHouseBedLantern (1)_3
+  - first:
+      213: 2539760632611420265
+    second: SpritesheetHouseBedLantern (1)_4
+  - first:
+      213: 4462193957272831119
+    second: SpritesheetHouseBedLantern (1)_5
+  - first:
+      213: -2332356053408661291
+    second: SpritesheetHouseBedLantern (1)_6
+  - first:
+      213: 1289226197528098623
+    second: SpritesheetHouseBedLantern (1)_7
+  - first:
+      213: 8963459979879641527
+    second: SpritesheetHouseBedLantern (1)_8
+  - first:
+      213: -1564755065126695321
+    second: SpritesheetHouseBedLantern (1)_9
+  - first:
+      213: -7348059231559397243
+    second: SpritesheetHouseBedLantern (1)_10
+  - first:
+      213: 3034912750848423220
+    second: SpritesheetHouseBedLantern (1)_11
+  - first:
+      213: 560872962062231179
+    second: SpritesheetHouseBedLantern (1)_12
+  - first:
+      213: 2196316032881872993
+    second: SpritesheetHouseBedLantern (1)_13
+  - first:
+      213: 8066541627592699680
+    second: SpritesheetHouseBedLantern (1)_14
+  - first:
+      213: 7022998494919146817
+    second: SpritesheetHouseBedLantern (1)_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SpritesheetHouseBedLantern (1)_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 141
+        width: 81
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70413badcd348a790800000000000000
+      internalID: -7518684962054007801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpritesheetHouseBedLantern (1)_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 93
+        width: 39
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4e108e95e07c9730800000000000000
+      internalID: 4007201899961917002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpritesheetHouseBedLantern (1)_2
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 93
+        width: 39
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bdd150e5b087d450800000000000000
+      internalID: 6113496537819635129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpritesheetHouseBedLantern (1)_3
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 93
+        width: 72
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec80d7f855c83cb0800000000000000
+      internalID: -4883936809977869077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpritesheetHouseBedLantern (1)_4
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 61
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9683351d6da0f3320800000000000000
+      internalID: 2539760632611420265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpritesheetHouseBedLantern (1)_5
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 77
+        width: 74
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f84442e23c5eced30800000000000000
+      internalID: 4462193957272831119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpritesheetHouseBedLantern (1)_6
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 65
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d048dad68ec1afd0800000000000000
+      internalID: -2332356053408661291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpritesheetHouseBedLantern (1)_7
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 45
+        width: 74
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f373ac2656044e110800000000000000
+      internalID: 1289226197528098623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpritesheetHouseBedLantern (1)_8
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 45
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b1f72b7c5b946c70800000000000000
+      internalID: 8963459979879641527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpritesheetHouseBedLantern (1)_9
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 49
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e41a60f8fd84ae0800000000000000
+      internalID: -1564755065126695321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpritesheetHouseBedLantern (1)_10
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 45
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5805f528f03760a90800000000000000
+      internalID: -7348059231559397243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpritesheetHouseBedLantern (1)_11
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 45
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 435bf96311d2e1a20800000000000000
+      internalID: 3034912750848423220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpritesheetHouseBedLantern (1)_12
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 29
+        width: 22
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8627d3ccfe98c700800000000000000
+      internalID: 560872962062231179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpritesheetHouseBedLantern (1)_13
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 33
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1605b6a9bc1ea7e10800000000000000
+      internalID: 2196316032881872993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpritesheetHouseBedLantern (1)_14
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 0
+        width: 76
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02f60963fdc12ff60800000000000000
+      internalID: 8066541627592699680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SpritesheetHouseBedLantern (1)_15
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 0
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d32c3fbe3b67160800000000000000
+      internalID: 7022998494919146817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9c30ed29716c82d49bb8bac40decd2e3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SpritesheetHouseBedLantern (1)_0: -7518684962054007801
+      SpritesheetHouseBedLantern (1)_1: 4007201899961917002
+      SpritesheetHouseBedLantern (1)_10: -7348059231559397243
+      SpritesheetHouseBedLantern (1)_11: 3034912750848423220
+      SpritesheetHouseBedLantern (1)_12: 560872962062231179
+      SpritesheetHouseBedLantern (1)_13: 2196316032881872993
+      SpritesheetHouseBedLantern (1)_14: 8066541627592699680
+      SpritesheetHouseBedLantern (1)_15: 7022998494919146817
+      SpritesheetHouseBedLantern (1)_2: 6113496537819635129
+      SpritesheetHouseBedLantern (1)_3: -4883936809977869077
+      SpritesheetHouseBedLantern (1)_4: 2539760632611420265
+      SpritesheetHouseBedLantern (1)_5: 4462193957272831119
+      SpritesheetHouseBedLantern (1)_6: -2332356053408661291
+      SpritesheetHouseBedLantern (1)_7: 1289226197528098623
+      SpritesheetHouseBedLantern (1)_8: 8963459979879641527
+      SpritesheetHouseBedLantern (1)_9: -1564755065126695321
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
