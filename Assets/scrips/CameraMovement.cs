@@ -10,6 +10,7 @@ public class CameraMovement : MonoBehaviour
    
     private void FixedUpdate()
     {
+        //if (playerTransform == null) return;
         CameraMove();
     }
 

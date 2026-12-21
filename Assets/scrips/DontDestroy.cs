@@ -6,9 +6,24 @@ public class DontDestroy : MonoBehaviour
     private void Awake()
     {
         objectID = name + transform.position.ToString();
+        for (int i = 0; i < Object.FindObjectsByType<DontDestroy>().Length; i++)
+        {
+            if (Object.FindObjectsByType<DontDestroy>()[i] != this)
+            {
+                if (Object.FindObjectsByType<DontDestroy>()[i].objectID == objectID)
+                {
+                    //gameObject.SetActive(false);
+                    Destroy(gameObject);
+                    return;
+                }
+            }
+
+        }
+
+        DontDestroyOnLoad(gameObject);
     }
 
-    void Start()
+    /*void Start()
     {
         for (int i = 0; i < Object.FindObjectsByType<DontDestroy>().Length; i++)
         {
@@ -16,7 +31,9 @@ public class DontDestroy : MonoBehaviour
             {
                 if (Object.FindObjectsByType<DontDestroy>()[i].objectID == objectID)
                 {
+                    gameObject.SetActive(false);
                     Destroy(gameObject);
+                    return;
                 }
             }
             
@@ -24,7 +41,7 @@ public class DontDestroy : MonoBehaviour
         
         DontDestroyOnLoad(gameObject);
 
-    }
+    }*/
 
     
     void Update()

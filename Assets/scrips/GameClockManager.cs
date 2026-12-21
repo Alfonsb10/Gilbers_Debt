@@ -1,27 +1,29 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 using TMPro;
-using Unity.VisualScripting;
-
+using UnityEngine.UI;
+using System.Collections;
 public class GameClockManager : MonoBehaviour
 {
     [Header("Clock UI")]
     [SerializeField] private TMP_Text clockText;
     [SerializeField] private TMP_Text dayText;
     [SerializeField] private TMP_Text monthText;
-    private float elaspedTime;
+    [Space(9)]
+    public float elaspedTime;
+    [SerializeField] public float sleepDuration = 3f;
+    [SerializeField] private float FadeBackTime = 0.5f;
+
 
     [Space(9)]
     [SerializeField] private bool pauseTime;
      public bool isInBed = false;
     
     [Header("Time in a day in seconds (86400 = 1 day)")]
-    [SerializeField] private float timeInADay = 86400f;
+    [SerializeField] public float timeInADay = 86400f;
 
     [Header("Time")]
     [SerializeField] private float timeScale;
-    [SerializeField] private float StartHour;
+    [SerializeField] public float StartHour;
     [Header("Current Date, 1 to 28")]
     [SerializeField] private float currentDay = 1;
     [Header("Current Season, 0 to 3")]
@@ -31,19 +33,38 @@ public class GameClockManager : MonoBehaviour
     [Header("Current year, 1 and up")]
     [SerializeField] private float currentYear = 1;
 
-    [SerializeField] private float sleepDuration = 3f;
+    
     private float sleepStartTime;
     private float sleepTimer;
 
     static public PlayerMovement playerMovement;
 
+
+    //sleep go to black :
+    private GameObject Fade;
+    private Image FadeImage;
+    private float FadeElapsed = 0;
+
+
     private void Start()
     {
         elaspedTime = StartHour * 3600f;
+
+        WorldLight.gameClockManager = this;
+
+        Fade = GameObject.FindWithTag("FadeToBlackImage");
+        FadeImage = Fade.GetComponent<Image>();
+
+        
     }
 
     private void Update()
     {
+        if (WorldLight.gameClockManager == null)
+        {
+            WorldLight.gameClockManager = this;
+        }
+        
         if (!pauseTime)
         {
             if (isInBed)
@@ -53,7 +74,7 @@ public class GameClockManager : MonoBehaviour
                 sleepTimer += Time.deltaTime;
                 float t = Mathf.Clamp01(sleepDuration > 0f ? sleepTimer / sleepDuration : 1f);
                 elaspedTime = Mathf.Lerp(sleepStartTime, timeInADay, t);
-
+                
             }
             else
             {
@@ -124,6 +145,18 @@ public class GameClockManager : MonoBehaviour
     }   
     void AdvanceDay()
     {
+
+        /*Color color = FadeImage.color;
+        color.a = 0;
+        FadeImage.color = color;*/
+        StartCoroutine(AlphaChangeBack());
+
+        GameObject AnimationOff = GameObject.FindWithTag("PlayerAnimation");
+        //AnimationOff.SetActive(true);
+        var Anim = AnimationOff.GetComponent<Animator>();
+        Anim.enabled = true;
+
+
         isInBed = false;
         sleepTimer = 0f;
         playerMovement.enabled = true;
@@ -142,6 +175,25 @@ public class GameClockManager : MonoBehaviour
         
 
             elaspedTime = StartHour * 3600f;
+        
+    }
+    private IEnumerator AlphaChangeBack()
+    {
+        FadeElapsed = 0;
+        while (FadeElapsed < FadeBackTime)
+        {
+            Color color = FadeImage.color;
+            //color.a = 0;
+
+            FadeElapsed += Time.deltaTime;
+            float x = FadeElapsed / FadeBackTime;
+            color.a = 1 - x;
+
+            FadeImage.color = color;
+
+
+        yield return null;
+        }
         
     }
 }

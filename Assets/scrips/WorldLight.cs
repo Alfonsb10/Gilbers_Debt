@@ -1,16 +1,39 @@
 using UnityEngine;
+using UnityEngine.Rendering.Universal;
 
+
+[RequireComponent(typeof(Light2D))]
 public class WorldLight : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    [SerializeField] private Gradient gradient;
+    private Light2D light;
+    static public GameClockManager gameClockManager;
+    
+
+
+
+    
+    private void Awake()
     {
+        light = GetComponent<Light2D>();
         
     }
+    private void Start()
+    {
+        light = GetComponent<Light2D>();
+    }
 
-    // Update is called once per frame
+
     void Update()
     {
-        
+        if (gameClockManager.isInBed)
+        {
+            //light = GetComponent<Light2D>();
+            /*float Percentage = gameClockManager.elaspedTime/ gameClockManager.timeInADay;
+            light.color = gradient.Evaluate(Percentage);*/
+        }
+        //light = GetComponent<Light2D>();
+        float Percentage = gameClockManager.elaspedTime / gameClockManager.timeInADay;
+        light.color = gradient.Evaluate(Percentage);
     }
 }
