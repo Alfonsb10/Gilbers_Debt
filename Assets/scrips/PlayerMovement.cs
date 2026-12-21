@@ -74,16 +74,7 @@ public class PlayerMovement : MonoBehaviour
             {
                 animator.SetFloat("directionY", 0);
                 animator.SetBool("directionX", true);
-               
-                
-               
             }
         }
-        
-       
-
-       
-
-
     }
 }

@@ -1,0 +1,36 @@
+{
+    "version": 1,
+    "name": "CustomInputs",
+    "maps": [
+        {
+            "name": "Inventory",
+            "id": "b87d0e4f-4bb6-40c7-b110-3dcef4f91c76",
+            "actions": [
+                {
+                    "name": "Open",
+                    "type": "Button",
+                    "id": "7f57942e-142c-4a9e-9941-4058c2b25648",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "9adb3884-854d-440c-96ad-19cdc9cba40b",
+                    "path": "<Keyboard>/tab",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Open",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
