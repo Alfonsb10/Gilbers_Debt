@@ -6,6 +6,7 @@ public class InputsCustom : MonoBehaviour
 {
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     public GameObject mainInvGroup;
+    public TileManager tileManager;
    
     private bool inventoryOpen = false;
 
@@ -39,6 +40,20 @@ public class InputsCustom : MonoBehaviour
 
             }
 
+        }
+    }
+
+    public void ToHoe(InputAction.CallbackContext context)
+    {
+        if (context.started)
+        {
+            Debug.Log("hoeing");
+            Vector3Int position = new Vector3Int((int)transform.position.x, (int)transform.position.y, 0);
+
+            if (tileManager.isInteractable(position) == true)
+            {
+                Debug.Log("Tile is interactable");
+            }
         }
     }
 }

@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 6782225899170421827}
   - component: {fileID: 787126863433563588}
   - component: {fileID: 7264579034200097593}
+  - component: {fileID: 8663152592127920578}
   m_Layer: 0
   m_Name: CustomInputs
   m_TagString: Untagged
@@ -46,6 +47,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InputsCustom
   mainInvGroup: {fileID: 0}
+  tileManager: {fileID: 0}
 --- !u!114 &7264579034200097593
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -87,8 +89,37 @@ MonoBehaviour:
         m_CallState: 2
     m_ActionId: 7f57942e-142c-4a9e-9941-4058c2b25648
     m_ActionName: 'Inventory/Open[/Keyboard/tab]'
+  - m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 787126863433563588}
+        m_TargetAssemblyTypeName: InputsCustom, Assembly-CSharp
+        m_MethodName: ToHoe
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: 04578f1d-95ec-4f98-954b-dd04a94c4711
+    m_ActionName: 'Inventory/Hoeing[/Mouse/leftButton]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
   m_DefaultActionMap: Inventory
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 0}
+--- !u!114 &8663152592127920578
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4510036596370510485}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 675d7d7d68c8bae468f014317473f064, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DontDestroy
+  objectID: 
